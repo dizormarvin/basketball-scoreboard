@@ -1,0 +1,20 @@
+let home = 0;
+let guest = 0;
+
+function addPoints(team, points) {
+    if (team === "home") {
+        home += points;
+        document.getElementById("homeScore").textContent = home;
+    } else {
+        guest += points;
+        document.getElementById("guestScore").textContent = guest;
+    }
+}
+
+function resetScore() {
+    home = 0;
+    guest = 0;
+
+    document.getElementById("homeScore").textContent = home;
+    document.getElementById("guestScore").textContent = guest;
+}
